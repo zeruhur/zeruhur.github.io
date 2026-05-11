@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ description }}" />
+    <link rel="stylesheet" href="https://unpkg.com/sakura.css/css/sakura.css" media="(prefers-color-scheme: light)" />
+    <link rel="stylesheet" href="https://unpkg.com/sakura.css/css/sakura-dark.css" media="(prefers-color-scheme: dark)" />
+    <style>
+      body {
+        max-width: 560px;
+        margin: 5vh auto 4rem;
+        padding: 0 1.5rem;
+        text-align: center;
+      }
+
+      header {
+        margin-bottom: 2.5rem;
+      }
+
+      header h1 {
+        font-size: 2.4rem;
+        margin-bottom: 0.25rem;
+        letter-spacing: -0.02em;
+      }
+
+      .tagline {
+        color: #888;
+        font-style: italic;
+        margin-top: 0;
+      }
+
+      .links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .links li {
+        width: 100%;
+        max-width: 320px;
+        margin: 0.4rem 0;
+      }
+
+      .links a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.6rem;
+        padding: 0.65rem 1.2rem;
+        width: 100%;
+        box-sizing: border-box;
+        border: 1px solid currentColor;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: opacity 0.15s;
+      }
+
+      .links a:hover {
+        opacity: 0.7;
+        text-decoration: none;
+      }
+
+      .links svg {
+        flex-shrink: 0;
+      }
+
+      footer {
+        margin-top: 3rem;
+        font-size: 0.8rem;
+        color: #aaa;
+      }
+    </style>
+  </head>
+  <body>
+    {{ content | safe }}
+  </body>
+</html>
