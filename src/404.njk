@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: Page not found
+description: This page does not exist.
+permalink: 404.html
+---
+
+<script>
+  // Files of moved projects (PDF, EPUB, images) go to the same path at the new address.
+  (function () {
+    var base = {{ moved.base | dump | safe }};
+    var slugs = [{% for p in moved.projects %}{{ p.slug | dump | safe }}{% if not loop.last %}, {% endif %}{% endfor %}];
+    if (slugs.indexOf(location.pathname.split("/")[1]) !== -1) {
+      location.replace(base + location.pathname + location.search + location.hash);
+    }
+  })();
+</script>
+
+<header>
+  <h1>Page not found</h1>
+  <p class="tagline"><a href="/">zeruhur.icu</a></p>
+</header>

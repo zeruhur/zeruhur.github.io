@@ -1,0 +1,17 @@
+{
+  "base": "https://loreseed.zotiquestgames.com",
+  "projects": [
+    {
+      "slug": "flowhold",
+      "title": "Flowhold",
+      "pages": [
+        "index.html",
+        "docs/print-and-play.html",
+        "docs/core-engine.html",
+        "docs/set-0.html",
+        "docs/flavors.html",
+        "docs/horde-and-hold.html"
+      ]
+    }
+  ]
+}
