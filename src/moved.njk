@@ -1,0 +1,23 @@
+---
+pagination:
+  data: movedPages
+  size: 1
+  alias: moved
+permalink: "{{ moved.file }}"
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ moved.title }} has moved</title>
+    <link rel="canonical" href="{{ moved.target }}" />
+    <script>
+      location.replace({{ moved.target | dump | safe }} + location.search + location.hash);
+    </script>
+    <meta http-equiv="refresh" content="1; url={{ moved.target }}" />
+  </head>
+  <body>
+    <p>{{ moved.title }} has moved to <a href="{{ moved.target }}">{{ moved.target }}</a>.</p>
+  </body>
+</html>
