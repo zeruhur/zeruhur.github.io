@@ -12,6 +12,70 @@
         "docs/flavors.html",
         "docs/horde-and-hold.html"
       ]
+    },
+    {
+      "slug": "bare_table",
+      "title": "Bare Table",
+      "pages": [
+        "index.html",
+        "docs/fog.html",
+        "docs/guidelines.html",
+        "docs/hidden-council.html",
+        "docs/manifesto.html",
+        "docs/rank-and-file.html",
+        "docs/sown-ground.html",
+        "docs/table-stakes.html"
+      ]
+    },
+    {
+      "slug": "the_five_galaxies",
+      "title": "The Five Galaxies",
+      "pages": [
+        "74xx_cold_signal.html",
+        "74xx_grey_channel.html",
+        "74xx_oddspace.html",
+        "74xx_skirmish_cadets.html",
+        "74xx_skirmish_fleet.html",
+        "74xx_space_cadets.html",
+        "74xx_star_trader.html",
+        "index.html",
+        "maps.html",
+        "orion_timeline.html",
+        "setting/GLOSSARY.html",
+        "setting/the_five_galaxies.html"
+      ]
+    },
+    {
+      "slug": "terra_beyond",
+      "title": "Terra Beyond",
+      "pages": [
+        "docs/about.html",
+        "docs/example-document.html",
+        "docs/frontier-beyond-sol.html",
+        "docs/gallery.html",
+        "docs/maps.html",
+        "docs/orion-beyond-the-frontier.html",
+        "docs/sol-beyond-earth.html",
+        "docs/sol_union_calendar.html",
+        "docs/terra_beyond_timeline.html",
+        "index.html"
+      ]
+    },
+    {
+      "slug": "decksharp",
+      "title": "DECK#",
+      "pages": [
+        "docs/about.html",
+        "docs/en/decksharp_annotation_guide.html",
+        "docs/en/decksharp_design_guide.html",
+        "docs/en/decksharp_notes.html",
+        "docs/en/decksharp_specs.html",
+        "docs/it/decksharp_guida_annotazione.html",
+        "docs/it/decksharp_guida_design.html",
+        "docs/it/decksharp_notes.html",
+        "docs/it/decksharp_specs.html",
+        "index.html"
+      ]
     }
   ]
 }
