@@ -74,7 +74,10 @@
         "docs/it/decksharp_guida_design.html",
         "docs/it/decksharp_notes.html",
         "docs/it/decksharp_specs.html",
-        "index.html"
+        "games.html",
+        "giochi.html",
+        "index.html",
+        "italiano.html"
       ]
     }
   ]
